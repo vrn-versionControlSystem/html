@@ -1,0 +1,15 @@
+.nav-link,
+.dropdown-item {
+  color: black; /* default */
+  text-decoration: none;
+}
+
+.nav-link:hover,
+.dropdown-item:hover {
+  color: red;
+}
+
+.active-link {
+  color: skyblue !important;
+  text-decoration: underline !important;
+}
